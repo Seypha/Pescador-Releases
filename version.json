@@ -1,6 +1,6 @@
 {
-  "version": "1.0.6",
-  "download_url": "https://github.com/Seypha/Pescador-Releases/releases/download/Pescador-1.0.6/Pescador.exe",
-  "release_url": "https://github.com/Seypha/Pescador-Releases/releases/tag/Pescador-1.0.6",
-  "notes": "Versão 1.0.6 — atalhos configuráveis por canal, agora ativos somente com o Pescador em primeiro plano."
+  "version": "1.0.7",
+  "download_url": "https://github.com/Seypha/Pescador-Releases/releases/download/Pescador-1.0.7/Pescador.exe",
+  "release_url": "https://github.com/Seypha/Pescador-Releases/releases/tag/Pescador-1.0.7",
+  "notes": "Versão 1.0.7 — correção do intervalo de pesca: novas tentativas são agendadas imediatamente após o envio do comando, sem aguardar a resposta do TwishBot."
 }
