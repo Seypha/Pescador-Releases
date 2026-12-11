@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "download_url": "https://github.com/Seypha/Pescador-Releases/releases/download/Pescador/Pescador.exe",
-  "release_url": "https://github.com/Seypha/Pescador-Releases/releases/tag/Pescador",
-  "notes": "Versão 1.0.1 — atualização de teste do atualizador."
+  "version": "1.0.2",
+  "download_url": "https://github.com/Seypha/Pescador-Releases/releases/download/Pescador-1.0.2/Pescador.exe",
+  "release_url": "https://github.com/Seypha/Pescador-Releases/releases/tag/Pescador-1.0.2",
+  "notes": "Versão 1.0.2 — arquivos temporários e backup do atualizador agora ficam na pasta TEMP."
 }
