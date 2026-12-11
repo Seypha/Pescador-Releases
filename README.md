@@ -1,6 +1,6 @@
 # Pescador — Atualizações
 
-Este repositório público hospeda os metadados e os lançamentos oficiais do Pescador (Twish Bot).
+Este repositório público hospeda os metadados e os lançamentos oficiais do Pescador.
 
 ## Atualizações
 
