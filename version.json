@@ -1,6 +1,6 @@
 {
   "version": "1.0.3",
-  "download_url": "https://github.com/Seypha/Pescador-Releases/releases/download/Pescador-1.0.3/Pescador.exe",
-  "release_url": "https://github.com/Seypha/Pescador-Releases/releases/tag/Pescador-1.0.3",
-  "notes": "Versão 1.0.3 — adiciona estatísticas da sessão atual e histórico de atualizações."
+  "download_url": "https://github.com/Seypha/Pescador-Releases/releases/download/Pescador-1.0.4/Pescador.exe",
+  "release_url": "https://github.com/Seypha/Pescador-Releases/releases/tag/Pescador-1.0.4",
+  "notes": "Versão 1.0.4 - nova logica de reset sem depender das respostas do twishbot."
 }
