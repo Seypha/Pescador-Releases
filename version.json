@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "download_url": "",
-  "release_url": "https://github.com/Seypha/Pescador-Releases/releases/latest",
-  "notes": "Versão inicial do sistema de atualização. O executável será publicado em uma Release."
+  "version": "1.0.1",
+  "download_url": "https://github.com/Seypha/Pescador-Releases/releases/download/Pescador/Pescador.exe",
+  "release_url": "https://github.com/Seypha/Pescador-Releases/releases/tag/Pescador",
+  "notes": "Versão 1.0.1 — atualização de teste do atualizador."
 }
