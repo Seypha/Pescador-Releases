@@ -2,5 +2,5 @@
   "version": "1.0.8",
   "download_url": "https://github.com/Seypha/Pescador-Releases/releases/download/1.0.8/Pescador.exe",
   "release_url": "https://github.com/Seypha/Pescador-Releases/releases/tag/1.0.8",
-  "notes": "Versão 1.0.8 — logs técnicos separados do log principal; mensagens do TwishBot, mensagens próprias, menções e erros fatais permanecem em destaque. Detecção de $pescar manual com reinício do cooldown por canal. Melhorias no monitoramento de mensagens próprias e preservação do histórico de logs técnicos."
+  "notes": "Versão 1.0.8 — logs técnicos separados do log principal; mensagens do Bot, mensagens próprias, menções e erros fatais permanecem em destaque. Detecção de comando manual com reinício do cooldown por canal. Melhorias no monitoramento de mensagens próprias e preservação do histórico de logs técnicos."
 }
