@@ -1,6 +1,6 @@
 {
-  "version": "1.1.9",
+  "version": "1.2.0",
   "download_url": "https://github.com/Seypha/Pescador-Releases/releases/download/1.2.0/Pescador.exe",
   "release_url": "https://github.com/Seypha/Pescador-Releases/releases/tag/1.2.0",
-  "notes": "Versão 1.2.0."
+  "notes": "Novidades da versão 1.2.0:\n• Corrigida a contabilização das vendas: agora registra somente o valor da venda, sem confundir com o saldo da conta.\n• Estatísticas de sessão mostram a arrecadação e a quantidade de vendas concluídas.\n• Histórico de eventos aprimorado, com filtros para não registrar respostas comuns de pescaria nem frases específicas de provocação.\n• Power-ups de pesca alternam entre $pescar e $pescar 1, sem mensagens aleatórias entre os comandos.\n• Ajustados os tempos de reação a eventos e o intervalo variável entre comandos de pesca.\n• Durante expedições, o bot prioriza o canal da expedição.\n• Ajustado o contador de tentativas AFK para não incluir comandos disparados pelos power-ups."
 }
