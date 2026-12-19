@@ -2,5 +2,5 @@
   "version": "1.2.1",
   "download_url": "https://github.com/Seypha/Pescador-Releases/releases/download/1.2.1/Pescador.exe",
   "release_url": "https://github.com/Seypha/Pescador-Releases/releases/tag/1.2.1",
-  "notes": "Novidades da versão 1.2.1"
+  "notes": "Novidades da versão 1.2.1:\n• Interface mais compacta, com opção de esconder o painel e manter os contadores visíveis.\n• Indicador de pausa AFK compacto e botão para sair da pausa rapidamente.\n• Correção nas estatísticas de vendas: contabiliza apenas vendas identificadas como sendo da conta configurada e registra o valor correto da transação.\n• Ajustes no reconhecimento de mensagens de itens raros."
 }
